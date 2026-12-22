@@ -1,0 +1,6 @@
+{
+  "name": "Orbital Resume Studio",
+  "description": "An interactive, customizable personal resume website featuring a cursor-tracking centerpiece portrait, built-in resume editor with local storage, print-ready CV view, and Render.com deployment blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
